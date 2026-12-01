@@ -13,6 +13,7 @@ implements Discountable{
         super(id, name, price); // must be the first statement
         this.weightKg = weightKg;
         this.dimensions = dimensions;
+        this.discountedPrice = price;
     }
     public double getWeightKg() { return weightKg; }
     public String getDimensions() { return dimensions; }

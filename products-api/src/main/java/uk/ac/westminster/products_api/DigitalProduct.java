@@ -13,6 +13,7 @@ public class DigitalProduct extends Product
             super(id, name, price);
             this.downloadUrl = downloadUrl;
             this.fileSizeMB = fileSizeMB;
+            this.discountedPrice = price;
         }
     public String getDownloadUrl() {
         return downloadUrl;

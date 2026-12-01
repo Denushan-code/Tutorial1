@@ -15,8 +15,12 @@ public class ProductController {
 //    public Product getById (@PathVariable Long id) {
 //
 //        return new Product(id, "Laptop", 999.99  );
-    @Autowired
-    private ProductService productService;
+
+    private final ProductService productService;
+
+    public ProductController(ProductService productService) {
+        this.productService = productService;
+    }
 
     @GetMapping("/products")
     public List<Product> getAllProducts() {
